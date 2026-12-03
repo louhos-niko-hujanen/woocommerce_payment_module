@@ -1,3 +1,7 @@
-### 2.7.4 - 2026-07-23
-* Added support for YITH Gift Cards
-* Gift card remaining amount can be used for shipping costs if gift card amount is more than items amount
+### 2.8.0 - 2026-12-02
+* Make callback URLs tamper-resistant by adding timestamp and hash parameters
+* Make payment order number assignment compatible with other plugins
+* Remove unnecessary surcharge handling
+* Fix version number discrepancies
+
+Security-related findings and responsible disclosure by https://github.com/kta1kri .
